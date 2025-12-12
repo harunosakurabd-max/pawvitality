@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PawVitality - Premium Pet Care</title>
+    <style>
+        /* Mobile First CSS */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; line-height: 1.6; }
+        
+        /* Navigation */
+        .navbar { background: white; padding: 15px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); position: fixed; width: 100%; top: 0; z-index: 1000; }
+        .nav-container { display: flex; justify-content: space-between; align-items: center; }
+        .logo { color: #4CAF50; font-size: 1.5rem; font-weight: bold; }
+        .logo i { margin-right: 10px; }
+        .menu-btn { background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+        .nav-links { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: white; padding: 20px; }
+        .nav-links.active { display: block; }
+        
+        /* Hero */
+        .hero { padding: 100px 20px 50px; text-align: center; background: linear-gradient(135deg, #f0f9ff, #e0f2f1); }
+        .hero h1 { font-size: 2rem; margin-bottom: 20px; color: #2c3e50; }
+        .hero p { color: #666; margin-bottom: 30px; max-width: 600px; margin: 0 auto 30px; }
+        .cta-btn { background: #4CAF50; color: white; padding: 15px 30px; border-radius: 50px; text-decoration: none; display: inline-block; }
+        
+        /* Sections */
+        .section { padding: 60px 20px; }
+        .section-title { text-align: center; margin-bottom: 40px; }
+        .card { background: white; border-radius: 15px; padding: 30px; margin: 20px 0; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .card-icon { width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 20px; color: white; font-size: 1.8rem; }
+        .green { background: #4CAF50; }
+        .blue { background: #2196F3; }
+        .orange { background: #FF9800; }
+        
+        /* Footer */
+        footer { background: #2c3e50; color: white; padding: 40px 20px; text-align: center; }
+        
+        @media (min-width: 768px) {
+            .menu-btn { display: none; }
+            .nav-links { display: flex !important; position: static; width: auto; background: none; padding: 0; gap: 30px; }
+            .cards-container { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo"><i class="fas fa-paw"></i> PawVitality</div>
+            <button class="menu-btn" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
+            <div class="nav-links" id="navLinks">
+                <a href="#wellness" style="color: #333; text-decoration: none; margin: 0 15px;">Health</a>
+                <a href="#peace" style="color: #333; text-decoration: none; margin: 0 15px;">Training</a>
+                <a href="#adventure" style="color: #333; text-decoration: none; margin: 0 15px;">Adventure</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Give Your Pet a Longer, Happier Life</h1>
+        <p>Premium solutions for health, training, and adventures. Trusted by pet parents worldwide.</p>
+        <a href="#wellness" class="cta-btn">Discover Solutions</a>
+    </section>
+
+    <!-- Wellness -->
+    <section id="wellness" class="section">
+        <div class="section-title">
+            <h2><i class="fas fa-heartbeat"></i> Health & Wellness</h2>
+            <p>Vet-approved supplements for your pet's health</p>
+        </div>
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-icon green"><i class="fas fa-bone"></i></div>
+                <h3>Joint Support</h3>
+                <p>Improves mobility and reduces pain.</p>
+                <a href="https://thepet.care/" target="_blank" class="cta-btn" style="margin-top: 15px; display: inline-block;">Learn More</a>
+            </div>
+            <div class="card">
+                <div class="card-icon green"><i class="fas fa-eye"></i></div>
+                <h3>Vision Health</h3>
+                <p>Protects against vision decline.</p>
+                <a href="https://thepet.care/" target="_blank" class="cta-btn" style="margin-top: 15px; display: inline-block;">Learn More</a>
+            </div>
+            <div class="card">
+                <div class="card-icon green"><i class="fas fa-bacteria"></i></div>
+                <h3>Digestive Aid</h3>
+                <p>Probiotics for better gut health.</p>
+                <a href="https://thepet.care/" target="_blank" class="cta-btn" style="margin-top: 15px; display: inline-block;">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Peace -->
+    <section id="peace" class="section" style="background: #f5f9fc;">
+        <div class="section-title">
+            <h2><i class="fas fa-volume-mute"></i> Training & Peace</h2>
+            <p>Gentle bark control without shock or fear</p>
+        </div>
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-icon blue"><i class="fas fa-heart"></i></div>
+                <h3>100% Humane</h3>
+                <p>Ultrasonic technology, no shocks.</p>
+                <a href="https://url-shortener.me/2UTK" target="_blank" class="cta-btn" style="background: #2196F3; margin-top: 15px; display: inline-block;">Discover</a>
+            </div>
+            <div class="card">
+                <div class="card-icon blue"><i class="fas fa-satellite-dish"></i></div>
+                <h3>Advanced Tech</h3>
+                <p>25KHz frequency, dogs only.</p>
+                <a href="https://url-shortener.me/2UTK" target="_blank" class="cta-btn" style="background: #2196F3; margin-top: 15px; display: inline-block;">Discover</a>
+            </div>
+            <div class="card">
+                <div class="card-icon blue"><i class="fas fa-sliders-h"></i></div>
+                <h3>Adjustable</h3>
+                <p>Customize for different breeds.</p>
+                <a href="https://url-shortener.me/2UTK" target="_blank" class="cta-btn" style="background: #2196F3; margin-top: 15px; display: inline-block;">Discover</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Adventure -->
+    <section id="adventure" class="section">
+        <div class="section-title">
+            <h2><i class="fas fa-hiking"></i> Travel & Adventure</h2>
+            <p>Leak-proof water bottle for pets</p>
+        </div>
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-icon orange"><i class="fas fa-lock"></i></div>
+                <h3>Zero-Leak</h3>
+                <p>No spills in bags or cars.</p>
+                <a href="https://url-shortener.me/2UTT" target="_blank" class="cta-btn" style="background: #FF9800; margin-top: 15px; display: inline-block;">Get Yours</a>
+            </div>
+            <div class="card">
+                <div class="card-icon orange"><i class="fas fa-shield-virus"></i></div>
+                <h3>BPA-Free</h3>
+                <p>Food-grade safety materials.</p>
+                <a href="https://url-shortener.me/2UTT" target="_blank" class="cta-btn" style="background: #FF9800; margin-top: 15px; display: inline-block;">Get Yours</a>
+            </div>
+            <div class="card">
+                <div class="card-icon orange"><i class="fas fa-feather-alt"></i></div>
+                <h3>Lightweight</h3>
+                <p>Perfect for travel and hikes.</p>
+                <a href="https://url-shortener.me/2UTT" target="_blank" class="cta-btn" style="background: #FF9800; margin-top: 15px; display: inline-block;">Get Yours</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="logo" style="color: white; font-size: 1.8rem; margin-bottom: 20px;">
+            <i class="fas fa-paw"></i> PawVitality
+        </div>
+        <p>Premium pet care solutions</p>
+        <p style="margin-top: 30px; opacity: 0.7;">&copy; 2024 PawVitality. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+        
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId !== '#') {
+                    const target = document.querySelector(targetId);
+                    if(target) {
+                        window.scrollTo({
+                            top: target.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                        document.getElementById('navLinks').classList.remove('active');
+                    }
+                }
+            });
+        });
+        
+        console.log('🐾 PawVitality loaded successfully!');
+    </script>
+</body>
+</html>
